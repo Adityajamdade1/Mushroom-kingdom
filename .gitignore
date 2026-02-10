@@ -1,0 +1,14 @@
+# ML model files
+*.h5
+*.hdf5
+
+# Colab / Drive junk
+content/
+drive/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (optional)
+Dataset/
